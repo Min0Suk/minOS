@@ -15,9 +15,9 @@
   const isMobile = () => window.matchMedia('(max-width: 760px)').matches;
 
   const eraNames = {
-    modern: '2026 · WINDOWS 11 DESKTOP',
-    win10: '2025 · WINDOWS 10-ERA',
-    win7: '2011–12 · WINDOWS 7 / OFFICE 2010 ERA'
+    modern: '2022–PRESENT · WINDOWS 11 DESKTOP',
+    win10: '2015–2021 · WINDOWS 10 DESKTOP',
+    win7: '2009–2012 · WINDOWS 7 / OFFICE 2010 ERA'
   };
   const windowIcons = {
     'about-window': '◉', 'projects-window': '▰', 'timeline-window': '◷',
@@ -153,7 +153,7 @@
     if (!eraNames[era]) return;
     root.dataset.era = era;
     selectedEra = era;
-    if (trayEra) trayEra.textContent = eraNames[era].replace(/^\d{4}–?\d{0,2} · /, '').toUpperCase();
+    if (trayEra) trayEra.textContent = eraNames[era].replace(/^[^·]+·\s*/, '').toUpperCase();
     if (updatePreview) updateEraPreview(era);
   }
 
@@ -161,8 +161,9 @@
     selectedEra = era;
     if (eraPreview) eraPreview.dataset.previewEra = era;
     if (eraPreviewName) eraPreviewName.textContent = eraNames[era] || eraNames.modern;
-    document.querySelectorAll('[data-era-select]').forEach((item) => {
-      item.classList.toggle('is-selected', item.dataset.eraSelect === era);
+    document.querySelectorAll('[data-era-select], [data-era-preview]').forEach((item) => {
+      const itemEra = item.dataset.eraSelect || item.dataset.eraPreview;
+      item.classList.toggle('is-selected', itemEra === era);
     });
   }
 
@@ -321,6 +322,12 @@
       const win = document.getElementById(taskButton.dataset.task);
       if (win?.classList.contains('is-minimized')) openWindow(win.id, { applyEra: false });
       else if (win) focusWindow(win);
+      return;
+    }
+
+    const eraPreviewButton = event.target.closest('[data-era-preview]');
+    if (eraPreviewButton) {
+      updateEraPreview(eraPreviewButton.dataset.eraPreview);
       return;
     }
 
