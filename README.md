@@ -59,6 +59,6 @@ The GitHub link currently points to the PetCare iOS repository and GitHub profil
 - This is a static site: no framework, backend, tracking script, or external component library is required.
 - Google Fonts are loaded remotely. The site falls back to system sans-serif fonts if Google Fonts are unavailable.
 - Era visuals are original, period-inspired interpretations, not exact recreations of Windows software.
-- Genuine Emoot, Scratch, Figma, GitHub, Swift, Python, and Windows brand marks are loaded from their official site or Simple Icons CDN endpoints. They are not AI-generated substitutes.
+- The Emoot mark is loaded from Emoot's official website. Scratch, Figma, GitHub, Swift, and Python marks are loaded from the Simple Icons CDN. The current Windows logo is the Wikimedia Commons `Windows logo - 2021.svg` asset, attributed there to Microsoft. These are genuine brand marks, not AI-generated substitutes.
 - University of Toronto is presented as a text-only education label. Its official brand guidelines require approval before public use of the university signature.
 - The wallpaper, project diagrams, and device mockup are drawn with CSS.
