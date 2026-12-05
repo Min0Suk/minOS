@@ -15,9 +15,9 @@
   const isMobile = () => window.matchMedia('(max-width: 760px)').matches;
 
   const eraNames = {
-    modern: '2026 · MODERN DESKTOP',
+    modern: '2026 · WINDOWS 11 DESKTOP',
     win10: '2025 · WINDOWS 10-ERA',
-    win7: '2011–12 · WINDOWS 7-ERA'
+    win7: '2011–12 · WINDOWS 7 / OFFICE 2010 ERA'
   };
   const windowIcons = {
     'about-window': '◉', 'projects-window': '▰', 'timeline-window': '◷',
@@ -30,7 +30,7 @@
 
   const translations = {
     en: {
-      topbar_context: 'Personal workspace', system_online: 'SYSTEM ONLINE',
+      topbar_context: 'Windows 11 desktop · personal workspace', system_online: 'SYSTEM ONLINE',
       desktop_eyebrow: 'A PORTFOLIO IN WINDOWS', desktop_title: 'Curiosity, <em>in progress.</em>',
       desktop_subtitle: 'A few windows into the work, experiments, and experiences that shape how I think.',
       icon_about: 'About Me', icon_projects: 'Projects', icon_timeline: 'Timeline', icon_toolbox: 'Toolbox', icon_contact: 'Contact',
@@ -86,7 +86,7 @@
       memory_note: 'A PERSONAL MILESTONE, NOT A FORMAL PROJECT'
     },
     ko: {
-      topbar_context: '개인 워크스페이스', system_online: '시스템 온라인',
+      topbar_context: 'Windows 11 데스크톱 · 개인 워크스페이스', system_online: '시스템 온라인',
       desktop_eyebrow: 'WINDOWS 안에 담은 포트폴리오', desktop_title: '호기심은, <em>계속 진행 중.</em>',
       desktop_subtitle: '생각하는 방식에 영향을 준 작업, 실험, 경험을 몇 개의 창으로 소개합니다.',
       icon_about: '소개', icon_projects: '프로젝트', icon_timeline: '타임라인', icon_toolbox: '도구상자', icon_contact: '연락하기',
@@ -333,6 +333,16 @@
       return;
     }
   });
+
+  const startSearch = document.getElementById('startSearch');
+  if (startSearch) {
+    startSearch.addEventListener('input', () => {
+      const query = startSearch.value.trim().toLocaleLowerCase();
+      document.querySelectorAll('.start-menu-grid [data-open]').forEach((button) => {
+        button.hidden = !button.textContent.toLocaleLowerCase().includes(query);
+      });
+    });
+  }
 
   if (startButton) startButton.addEventListener('click', toggleStartMenu);
   document.addEventListener('click', (event) => {
