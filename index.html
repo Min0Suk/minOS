@@ -22,7 +22,7 @@
   </div>
 
   <header class="desktop-topbar">
-    <div class="topbar-brand"><img class="windows-brand-mark" src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" alt=""><span>MIN.OS</span><span class="topbar-divider">/</span><span class="topbar-context" data-i18n="topbar_context">Personal workspace</span></div>
+    <div class="topbar-brand"><span class="brand-product-mark">MIN.OS</span><span class="topbar-divider">/</span><span class="topbar-context" data-i18n="topbar_context">Personal workspace</span></div>
     <div class="topbar-right">
       <span class="system-state"><span class="system-state-dot"></span><span data-i18n="system_online">SYSTEM ONLINE</span></span>
       <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">EN <span>/</span> KR</button>
@@ -143,6 +143,11 @@
       <div class="window-content timeline-content">
         <p class="micro-label" data-i18n="timeline_label">A WORK IN PROGRESS, OVER TIME</p><h2 data-i18n="timeline_heading">Every version leaves a trace<span class="accent-period">.</span></h2>
         <p class="section-intro" data-i18n="timeline_intro">Explore a point in the timeline to preview the desktop style of that era. The work opens in its own period-inspired window.</p>
+        <div class="era-picker" role="group" aria-label="Operating system era preview">
+          <button class="era-picker-option" type="button" data-era-preview="win7"><span class="era-picker-dot"></span><b>Windows 7</b><small>2009–2012</small></button>
+          <button class="era-picker-option" type="button" data-era-preview="win10"><span class="era-picker-dot"></span><b>Windows 10</b><small>2015–2021</small></button>
+          <button class="era-picker-option" type="button" data-era-preview="modern"><span class="era-picker-dot"></span><b>Windows 11</b><small>2022–present</small></button>
+        </div>
         <div class="era-preview" id="eraPreview" data-preview-era="modern">
           <div class="era-preview-head"><span class="era-preview-dot"></span><span id="eraPreviewName">2026 · MODERN DESKTOP</span><span class="era-preview-line"></span><span class="mono">THEME PREVIEW</span></div>
           <div class="era-preview-screen"><div class="preview-window"><div class="preview-title"></div><div class="preview-lines"><i></i><i></i><i></i></div><div class="preview-action"></div></div><div class="preview-orb"></div></div>
@@ -150,7 +155,7 @@
         </div>
         <div class="timeline-track">
           <button class="timeline-entry" type="button" data-era-select="win7" data-entry-open="scratch-window"><span class="timeline-year">2011–12</span><span class="timeline-marker"></span><span class="timeline-detail"><b data-i18n="tl_scratch_title">A first spark</b><small data-i18n="tl_scratch_desc">Elementary school · Scratch programming</small></span><span class="timeline-arrow">↗</span></button>
-          <button class="timeline-entry" type="button" data-era-select="win10" data-entry-open="emoot-window"><span class="timeline-year">2025</span><span class="timeline-marker"></span><span class="timeline-detail"><b data-i18n="tl_emoot_title">People, product, purpose</b><small data-i18n="tl_emoot_desc">Startup experience · Emoot</small></span><span class="timeline-arrow">↗</span></button>
+          <button class="timeline-entry" type="button" data-era-select="modern" data-entry-open="emoot-window"><span class="timeline-year">2025</span><span class="timeline-marker"></span><span class="timeline-detail"><b data-i18n="tl_emoot_title">People, product, purpose</b><small data-i18n="tl_emoot_desc">Startup experience · Emoot</small></span><span class="timeline-arrow">↗</span></button>
           <button class="timeline-entry" type="button" data-era-select="modern" data-entry-open="sync-window"><span class="timeline-year">2026</span><span class="timeline-marker"></span><span class="timeline-detail"><b data-i18n="tl_now_title">Connecting the systems</b><small data-i18n="tl_now_desc">Business systems · Data · Product building</small></span><span class="timeline-arrow">↗</span></button>
         </div>
         <p class="timeline-footnote" data-i18n="timeline_note">The operating-system visuals are creative interpretations of each period, not exact software recreations.</p>
@@ -219,7 +224,7 @@
     </section>
 
     <!-- PROJECT DETAIL: EMOOT -->
-    <section class="window detail-window window-emoot" id="emoot-window" data-window="emoot-window" data-era="win10" aria-label="Emoot startup experience" tabindex="-1" hidden>
+    <section class="window detail-window window-emoot" id="emoot-window" data-window="emoot-window" data-era="modern" aria-label="Emoot startup experience" tabindex="-1" hidden>
       <div class="window-titlebar drag-handle"><div class="window-appmark appmark-emoot"><img src="https://emoot.io/assets/img/logo-yellow.svg" alt="Emoot logo"></div><span class="window-title">Emoot — Experience Notes</span><div class="window-controls"><button class="window-control minimize" type="button" data-minimize aria-label="Minimize window"><span></span></button><button class="window-control maximize" type="button" data-maximize aria-label="Maximize window"><span></span></button><button class="window-control close" type="button" data-close aria-label="Close window"><span></span></button></div></div>
       <div class="window-content detail-content">
         <div class="detail-meta"><span class="project-status status-experience" data-i18n="status_experience">EXPERIENCE</span><span class="mono muted">2025 · STARTUP</span></div>
@@ -235,6 +240,8 @@
     <section class="window detail-window window-scratch" id="scratch-window" data-window="scratch-window" data-era="win7" aria-label="Early Scratch programming experience" tabindex="-1" hidden>
       <div class="window-titlebar drag-handle"><div class="window-appmark appmark-scratch"><img src="https://cdn.simpleicons.org/scratch/4D97FF" alt="Scratch logo"></div><span class="window-title">Scratch — First Experiments</span><div class="window-controls"><button class="window-control minimize" type="button" data-minimize aria-label="Minimize window"><span></span></button><button class="window-control maximize" type="button" data-maximize aria-label="Maximize window"><span></span></button><button class="window-control close" type="button" data-close aria-label="Close window"><span></span></button></div></div>
       <div class="window-content detail-content scratch-content">
+        <div class="legacy-era-strip"><span>WINDOWS 7</span><span>OFFICE 2010-ERA UI</span><span>2011–12</span></div>
+        <div class="legacy-office-ribbon" aria-label="Office 2010-inspired menu"><span class="legacy-file-tab">File</span><span class="is-active">Home</span><span>Insert</span><span>Design</span><span>View</span><span class="legacy-ribbon-hint">Creative computing</span></div>
         <div class="detail-meta"><span class="project-status status-origin" data-i18n="status_origin">THE BEGINNING</span><span class="mono muted">2011–12 · ELEMENTARY SCHOOL</span></div>
         <h2 data-i18n="scratch_heading">Before I knew what code could do<span class="accent-period">.</span></h2>
         <p class="detail-lead" data-i18n="scratch_lead">My first experience with programming was through Scratch. It made logic feel tangible: snap blocks together, give instructions, and see something happen on screen.</p>
@@ -260,7 +267,7 @@
   </div>
 
   <footer class="taskbar" aria-label="System taskbar">
-    <button class="start-button" id="startButton" type="button" aria-label="Open Start menu" aria-expanded="false"><img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" alt=""></button>
+    <button class="start-button" id="startButton" type="button" aria-label="Open Start menu" aria-expanded="false"><span class="start-launcher-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></button>
     <div class="taskbar-apps" id="taskbarApps" aria-label="Open windows">
       <button class="taskbar-app is-active" type="button" data-task="about-window" aria-label="About Min"><span>◉</span><i></i></button>
     </div>
