@@ -836,3 +836,13 @@ html[data-era="win7"] .desktop-topbar { background: rgba(9,37,65,.32); }
 @media (max-width: 420px) {
   .education-mark { width: 136px; min-height: 88px; }
 }
+
+
+/* Keep the centered Start panel centered after its entrance animation. */
+@keyframes start-menu-in {
+  from { opacity: 0; transform: translate(-50%, 9px) scale(.985); }
+  to { opacity: 1; transform: translate(-50%, 0) scale(1); }
+}
+html[data-era="modern"] .start-menu {
+  animation: start-menu-in .18s ease both;
+}
