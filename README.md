@@ -1,6 +1,6 @@
-# Min — Desktop Portfolio
+# Min — minOS Portfolio
 
-A responsive, interactive portfolio designed as a desktop environment. Projects and experiences open in draggable windows, and the timeline can preview period-inspired desktop themes.
+A responsive, interactive portfolio designed as a desktop environment. The default 2026 desktop uses a Windows 11 / Fluent-inspired interface; the 2025 Emoot experience opens in a Windows 10-inspired environment; and the 2011–12 Scratch story opens in a Windows 7 / Office 2010-era environment.
 
 ## Run locally
 
@@ -43,7 +43,7 @@ min-portfolio/
 - Select a desktop icon or launcher item to open a window.
 - Drag a window by its title bar on desktop.
 - Use minimize, maximize, and close controls.
-- Use the timeline to preview the 2011–12, 2025, and 2026 desktop styles.
+- Use the timeline to preview the 2011–12 Windows 7 / Office 2010-era, 2025 Windows 10-era, and 2026 Windows 11 desktop styles.
 - Switch between English and Korean with the language control at the top right.
 - On mobile, windows become full-width content panels and the bottom navigation replaces desktop dragging.
 - Press `Esc` to close the focused window. Use `Ctrl/Cmd + 1–5` to open the five main sections.
@@ -59,4 +59,6 @@ The GitHub link currently points to the PetCare iOS repository and GitHub profil
 - This is a static site: no framework, backend, tracking script, or external component library is required.
 - Google Fonts are loaded remotely. The site falls back to system sans-serif fonts if Google Fonts are unavailable.
 - Era visuals are original, period-inspired interpretations, not exact recreations of Windows software.
-- The wallpaper, project diagrams, and device mockup are drawn with CSS, so there are no image assets or image-hosting dependencies.
+- Genuine Emoot, Scratch, Figma, GitHub, Swift, Python, and Windows brand marks are loaded from their official site or Simple Icons CDN endpoints. They are not AI-generated substitutes.
+- University of Toronto is presented as a text-only education label. Its official brand guidelines require approval before public use of the university signature.
+- The wallpaper, project diagrams, and device mockup are drawn with CSS.
