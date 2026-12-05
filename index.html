@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en" data-era="modern">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Min — a business and technology graduate exploring systems, data, and digital products.">
+  <title>Min — Desktop Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <div class="desktop-wallpaper" aria-hidden="true">
+    <div class="wallpaper-glow wallpaper-glow--one"></div>
+    <div class="wallpaper-glow wallpaper-glow--two"></div>
+    <div class="wallpaper-grid"></div>
+    <div class="wallpaper-mark">M<span>.</span></div>
+  </div>
+
+  <header class="desktop-topbar">
+    <div class="topbar-brand"><span class="brand-dot"></span><span>MIN.OS</span><span class="topbar-divider">/</span><span class="topbar-context" data-i18n="topbar_context">Personal workspace</span></div>
+    <div class="topbar-right">
+      <span class="system-state"><span class="system-state-dot"></span><span data-i18n="system_online">SYSTEM ONLINE</span></span>
+      <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">EN <span>/</span> KR</button>
+    </div>
+  </header>
+
+  <main class="desktop" id="desktop" aria-label="Portfolio desktop">
+    <section class="desktop-intro" aria-label="Introduction">
+      <p class="eyebrow" data-i18n="desktop_eyebrow">A PORTFOLIO IN WINDOWS</p>
+      <h1 data-i18n="desktop_title">Curiosity, <em>in progress.</em></h1>
+      <p data-i18n="desktop_subtitle">A few windows into the work, experiments, and experiences that shape how I think.</p>
+    </section>
+
+    <nav class="desktop-icons" aria-label="Open portfolio sections">
+      <button class="desktop-icon" type="button" data-open="about-window">
+        <span class="desktop-icon-art icon-about" aria-hidden="true">◉</span><span data-i18n="icon_about">About Me</span>
+      </button>
+      <button class="desktop-icon" type="button" data-open="projects-window">
+        <span class="desktop-icon-art icon-folder" aria-hidden="true">▰</span><span data-i18n="icon_projects">Projects</span>
+      </button>
+      <button class="desktop-icon" type="button" data-open="timeline-window">
+        <span class="desktop-icon-art icon-timeline" aria-hidden="true">◷</span><span data-i18n="icon_timeline">Timeline</span>
+      </button>
+      <button class="desktop-icon" type="button" data-open="toolbox-window">
+        <span class="desktop-icon-art icon-toolbox" aria-hidden="true">▦</span><span data-i18n="icon_toolbox">Toolbox</span>
+      </button>
+      <button class="desktop-icon" type="button" data-open="contact-window">
+        <span class="desktop-icon-art icon-contact" aria-hidden="true">✉</span><span data-i18n="icon_contact">Contact</span>
+      </button>
+    </nav>
+
+    <div class="desktop-hint"><span class="hint-cursor">↗</span><span data-i18n="desktop_hint">Select an icon · Drag windows · Explore the timeline</span></div>
+
+    <!-- ABOUT WINDOW -->
+    <section class="window window-about is-open" id="about-window" data-window="about-window" data-era="modern" aria-label="About Min" tabindex="-1">
+      <div class="window-titlebar drag-handle">
+        <div class="window-appmark appmark-about">M</div>
+        <span class="window-title" data-i18n="about_titlebar">About Min — Readme</span>
+        <div class="window-controls">
+          <button class="window-control minimize" type="button" data-minimize aria-label="Minimize window"><span></span></button>
+          <button class="window-control maximize" type="button" data-maximize aria-label="Maximize window"><span></span></button>
+          <button class="window-control close" type="button" data-close aria-label="Close window"><span></span></button>
+        </div>
+      </div>
+      <div class="window-content about-content">
+        <div class="about-kicker"><span class="status-pill"><span></span><span data-i18n="open_to_work">OPEN TO OPPORTUNITIES</span></span><span class="mono muted">VANCOUVER, BC · CANADA</span></div>
+        <div class="about-hero-grid">
+          <div>
+            <p class="micro-label" data-i18n="about_greeting">HELLO, I'M</p>
+            <h2>Min<span class="accent-period">.</span></h2>
+            <p class="about-role" data-i18n="about_role">Business, technology, and systems — connected.</p>
+          </div>
+          <div class="profile-stamp" aria-label="University of Toronto graduate">
+            <span class="stamp-orbit"></span><span class="stamp-main">U<span>of</span>T</span><span class="stamp-caption">DEM <b>·</b> ECON</span>
+          </div>
+        </div>
+        <p class="about-copy" data-i18n="about_copy">I’m a University of Toronto graduate in Digital Enterprise Management with an Economics minor. I’m interested in the space where business needs become better systems: understanding a problem, mapping how work happens, and using data and technology to make the next step clearer.</p>
+        <p class="about-copy about-copy-secondary" data-i18n="about_copy_2">My path has moved from early curiosity about programming to product and program work, and now to building practical projects with code, data, and APIs. I like learning by making — then documenting what I learn so other people can use it.</p>
+        <div class="about-actions">
+          <button class="primary-button" type="button" data-open="projects-window"><span data-i18n="explore_work">Explore my work</span><span aria-hidden="true">↗</span></button>
+          <button class="text-button" type="button" data-open="timeline-window" data-i18n="view_timeline">View timeline</button>
+        </div>
+        <div class="career-direction">
+          <span class="micro-label" data-i18n="career_label">WHAT I’M WORKING TOWARD</span>
+          <div class="career-tags"><span>Business Systems Analyst</span><span>IT Business Analyst</span><span>Technology Consultant</span></div>
+        </div>
+        <div class="curiosity-strip"><span class="curiosity-mark">✳</span><p data-i18n="curiosity_copy">I’m naturally curious about what happens between the steps — how people, information, and tools connect, and where a small improvement can make the whole experience clearer.</p></div>
+        <div class="about-footer"><span data-i18n="about_footer">CURRENT FOCUS</span><span>Business Systems Analysis <i>·</i> Digital Products <i>·</i> Data</span></div>
+      </div>
+      <div class="window-resize-handle" aria-hidden="true"></div>
+    </section>
+
+    <!-- PROJECTS WINDOW -->
+    <section class="window window-projects" id="projects-window" data-window="projects-window" data-era="modern" aria-label="Selected work" tabindex="-1" hidden>
+      <div class="window-titlebar drag-handle">
+        <div class="window-appmark appmark-projects">▰</div>
+        <span class="window-title" data-i18n="projects_titlebar">Selected Work — Projects</span>
+        <div class="window-controls">
+          <button class="window-control minimize" type="button" data-minimize aria-label="Minimize window"><span></span></button>
+          <button class="window-control maximize" type="button" data-maximize aria-label="Maximize window"><span></span></button>
+          <button class="window-control close" type="button" data-close aria-label="Close window"><span></span></button>
+        </div>
+      </div>
+      <div class="window-content projects-content">
+        <div class="section-heading-row"><div><p class="micro-label" data-i18n="selected_work_label">SELECTED WORK</p><h2 data-i18n="projects_heading">Things I’ve worked on<span class="accent-period">.</span></h2></div><span class="mono muted small">04 ITEMS</span></div>
+        <p class="section-intro" data-i18n="projects_intro">A mix of hands-on builds, product work, and the early experiments that started it all. Select a card to open its own window.</p>
+        <div class="project-list">
+          <article class="project-card project-card-featured">
+            <div class="project-card-top"><span class="project-index">01 / CASE SIMULATION</span><span class="project-status status-progress" data-i18n="status_in_progress">IN PROGRESS</span></div>
+            <div class="project-card-body"><div class="project-symbol symbol-sync">↔</div><div class="project-card-copy"><h3>Order &amp; Inventory Sync</h3><p data-i18n="project_sync_short">A retail systems case simulation exploring how orders and inventory stay consistent across services.</p><div class="tag-row"><span>SQL</span><span>Python</span><span>REST API</span><span>GitHub</span><span>Jira</span></div></div><button class="open-project" type="button" data-open="sync-window" aria-label="Open Order and Inventory Sync project">↗</button></div>
+            <div class="project-card-bottom"><span data-i18n="project_sync_foot">SYSTEMS ANALYSIS · E-COMMERCE</span><span>2026</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-card-top"><span class="project-index">02 / IOS APP</span><span class="project-status status-build" data-i18n="status_building">BUILDING</span></div>
+            <div class="project-card-body"><div class="project-symbol symbol-pet">⌂</div><div class="project-card-copy"><h3>PetCare iOS</h3><p data-i18n="project_pet_short">A shared space for each pet, where everyone contributes to one common timeline.</p><div class="tag-row"><span>SwiftUI</span><span>iOS</span><span>GitHub</span></div></div><button class="open-project" type="button" data-open="pet-window" aria-label="Open PetCare iOS project">↗</button></div>
+            <div class="project-card-bottom"><span data-i18n="project_pet_foot">PRODUCT THINKING · NATIVE IOS</span><span>2026</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-card-top"><span class="project-index">03 / STARTUP EXPERIENCE</span><span class="project-status status-experience" data-i18n="status_experience">EXPERIENCE</span></div>
+            <div class="project-card-body"><div class="project-symbol symbol-emoot">✳</div><div class="project-card-copy"><h3>Emoot — Social Impact</h3><p data-i18n="project_emoot_short">Supporting program development around emotional intelligence and financial confidence for young Canadians.</p><div class="tag-row"><span>Figma</span><span>User Research</span><span>Coordination</span></div></div><button class="open-project" type="button" data-open="emoot-window" aria-label="Open Emoot experience">↗</button></div>
+            <div class="project-card-bottom"><span data-i18n="project_emoot_foot">PROGRAM DEVELOPMENT · USER INSIGHT</span><span>2025</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-card-top"><span class="project-index">04 / FIRST EXPERIMENT</span><span class="project-status status-origin" data-i18n="status_origin">THE BEGINNING</span></div>
+            <div class="project-card-body"><div class="project-symbol symbol-scratch"><span></span><span></span><span></span></div><div class="project-card-copy"><h3>My First Lines of Code</h3><p data-i18n="project_scratch_short">An early introduction to programming through Scratch — where logic became something I could play with.</p><div class="tag-row"><span>Scratch</span><span>Visual Logic</span><span>Creativity</span></div></div><button class="open-project" type="button" data-open="scratch-window" aria-label="Open Scratch story">↗</button></div>
+            <div class="project-card-bottom"><span data-i18n="project_scratch_foot">EARLY LEARNING · CREATIVE COMPUTING</span><span>2011–12</span></div>
+          </article>
+        </div>
+        <p class="fine-print" data-i18n="projects_note">Project status is shown transparently: work in progress, learning experiments, and experience are labelled as such.</p>
+      </div>
+      <div class="window-resize-handle" aria-hidden="true"></div>
+    </section>
+
+    <!-- TIMELINE WINDOW -->
+    <section class="window window-timeline" id="timeline-window" data-window="timeline-window" data-era="modern" aria-label="Timeline" tabindex="-1" hidden>
+      <div class="window-titlebar drag-handle">
+        <div class="window-appmark appmark-timeline">◷</div><span class="window-title" data-i18n="timeline_titlebar">Timeline — System Restore</span>
+        <div class="window-controls"><button class="window-control minimize" type="button" data-minimize aria-label="Minimize window"><span></span></button><button class="window-control maximize" type="button" data-maximize aria-label="Maximize window"><span></span></button><button class="window-control close" type="button" data-close aria-label="Close window"><span></span></button></div>
+      </div>
+      <div class="window-content timeline-content">
+        <p class="micro-label" data-i18n="timeline_label">A WORK IN PROGRESS, OVER TIME</p><h2 data-i18n="timeline_heading">Every version leaves a trace<span class="accent-period">.</span></h2>
+        <p class="section-intro" data-i18n="timeline_intro">Explore a point in the timeline to preview the desktop style of that era. The work opens in its own period-inspired window.</p>
+        <div class="era-preview" id="eraPreview" data-preview-era="modern">
+          <div class="era-preview-head"><span class="era-preview-dot"></span><span id="eraPreviewName">2026 · MODERN DESKTOP</span><span class="era-preview-line"></span><span class="mono">THEME PREVIEW</span></div>
+          <div class="era-preview-screen"><div class="preview-window"><div class="preview-title"></div><div class="preview-lines"><i></i><i></i><i></i></div><div class="preview-action"></div></div><div class="preview-orb"></div></div>
+          <button class="era-apply" id="applyEra" type="button" data-i18n="apply_era">Preview this desktop era ↗</button>
+        </div>
+        <div class="timeline-track">
+          <button class="timeline-entry" type="button" data-era-select="win7" data-entry-open="scratch-window"><span class="timeline-year">2011–12</span><span class="timeline-marker"></span><span class="timeline-detail"><b data-i18n="tl_scratch_title">A first spark</b><small data-i18n="tl_scratch_desc">Elementary school · Scratch programming</small></span><span class="timeline-arrow">↗</span></button>
+          <button class="timeline-entry" type="button" data-era-select="win10" data-entry-open="emoot-window"><span class="timeline-year">2025</span><span class="timeline-marker"></span><span class="timeline-detail"><b data-i18n="tl_emoot_title">People, product, purpose</b><small data-i18n="tl_emoot_desc">Startup experience · Emoot</small></span><span class="timeline-arrow">↗</span></button>
+          <button class="timeline-entry" type="button" data-era-select="modern" data-entry-open="sync-window"><span class="timeline-year">2026</span><span class="timeline-marker"></span><span class="timeline-detail"><b data-i18n="tl_now_title">Connecting the systems</b><small data-i18n="tl_now_desc">Business systems · Data · Product building</small></span><span class="timeline-arrow">↗</span></button>
+        </div>
+        <p class="timeline-footnote" data-i18n="timeline_note">The operating-system visuals are creative interpretations of each period, not exact software recreations.</p>
+      </div>
+      <div class="window-resize-handle" aria-hidden="true"></div>
+    </section>
+
+    <!-- TOOLBOX WINDOW -->
+    <section class="window window-toolbox" id="toolbox-window" data-window="toolbox-window" data-era="modern" aria-label="Toolbox and approach" tabindex="-1" hidden>
+      <div class="window-titlebar drag-handle">
+        <div class="window-appmark appmark-toolbox">▦</div><span class="window-title" data-i18n="toolbox_titlebar">Toolbox — System Information</span>
+        <div class="window-controls"><button class="window-control minimize" type="button" data-minimize aria-label="Minimize window"><span></span></button><button class="window-control maximize" type="button" data-maximize aria-label="Maximize window"><span></span></button><button class="window-control close" type="button" data-close aria-label="Close window"><span></span></button></div>
+      </div>
+      <div class="window-content toolbox-content">
+        <p class="micro-label" data-i18n="toolbox_label">TOOLS ARE A MEANS, NOT THE POINT</p><h2 data-i18n="toolbox_heading">The way I work<span class="accent-period">.</span></h2>
+        <p class="section-intro" data-i18n="toolbox_intro">I’m building a practical toolkit around understanding business problems, working with data, and turning requirements into useful systems.</p>
+        <div class="tool-groups">
+          <section class="tool-group"><div class="tool-group-number">01</div><div><h3 data-i18n="tool_data_title">Data &amp; analysis</h3><p data-i18n="tool_data_desc">Exploring, structuring, and communicating information.</p><div class="tag-row tag-row-large"><span>SQL</span><span>Python</span><span>Excel</span><span>Tableau</span></div></div></section>
+          <section class="tool-group"><div class="tool-group-number">02</div><div><h3 data-i18n="tool_systems_title">Systems &amp; product</h3><p data-i18n="tool_systems_desc">Thinking through workflows, interfaces, and how services connect.</p><div class="tag-row tag-row-large"><span>REST APIs</span><span>SwiftUI</span><span>Process Mapping</span><span>Figma</span></div></div></section>
+          <section class="tool-group"><div class="tool-group-number">03</div><div><h3 data-i18n="tool_collab_title">Delivery &amp; collaboration</h3><p data-i18n="tool_collab_desc">Making work visible, organised, and easier to hand off.</p><div class="tag-row tag-row-large"><span>GitHub</span><span>Jira</span><span>Documentation</span><span>User Research</span></div></div></section>
+        </div>
+        <div class="working-principle"><span class="principle-mark">“</span><p data-i18n="principle_copy">I like getting close to the actual problem: who needs what, where the process breaks, and what a useful solution should make easier.</p><span class="principle-caption" data-i18n="principle_caption">A PRACTICAL, BUSINESS-TO-TECH MINDSET</span></div>
+      </div>
+      <div class="window-resize-handle" aria-hidden="true"></div>
+    </section>
+
+    <!-- CONTACT WINDOW -->
+    <section class="window window-contact" id="contact-window" data-window="contact-window" data-era="modern" aria-label="Contact" tabindex="-1" hidden>
+      <div class="window-titlebar drag-handle">
+        <div class="window-appmark appmark-contact">✉</div><span class="window-title" data-i18n="contact_titlebar">Contact — New Message</span>
+        <div class="window-controls"><button class="window-control minimize" type="button" data-minimize aria-label="Minimize window"><span></span></button><button class="window-control maximize" type="button" data-maximize aria-label="Maximize window"><span></span></button><button class="window-control close" type="button" data-close aria-label="Close window"><span></span></button></div>
+      </div>
+      <div class="window-content contact-content">
+        <p class="micro-label" data-i18n="contact_label">LET’S CONNECT</p><h2 data-i18n="contact_heading">Have a good problem to solve<span class="accent-period">?</span></h2>
+        <p class="section-intro" data-i18n="contact_intro">I’m interested in early-career opportunities and conversations around business systems, technology, data, and digital products.</p>
+        <a class="contact-link" href="https://github.com/Min-vscode" target="_blank" rel="noreferrer"><span class="contact-link-icon">⌘</span><span><b>GitHub</b><small>github.com/Min-vscode</small></span><span class="contact-link-arrow">↗</span></a>
+        <div class="contact-note"><span class="note-icon">✳</span><p data-i18n="contact_note">The most interesting work often starts with a conversation. Tell me what you’re building, improving, or trying to understand.</p></div>
+      </div>
+      <div class="window-resize-handle" aria-hidden="true"></div>
+    </section>
+
+    <!-- PROJECT DETAIL: SYSTEMS CASE SIMULATION -->
+    <section class="window detail-window window-sync" id="sync-window" data-window="sync-window" data-era="modern" aria-label="Order and Inventory Sync case simulation" tabindex="-1" hidden>
+      <div class="window-titlebar drag-handle"><div class="window-appmark appmark-projects">↔</div><span class="window-title">Order &amp; Inventory Sync — Case File</span><div class="window-controls"><button class="window-control minimize" type="button" data-minimize aria-label="Minimize window"><span></span></button><button class="window-control maximize" type="button" data-maximize aria-label="Maximize window"><span></span></button><button class="window-control close" type="button" data-close aria-label="Close window"><span></span></button></div></div>
+      <div class="window-content detail-content">
+        <div class="detail-meta"><span class="project-status status-progress" data-i18n="status_in_progress">IN PROGRESS</span><span class="mono muted">2026 · E-COMMERCE / RETAIL</span></div>
+        <h2>Order &amp; Inventory<br>Synchronization<span class="accent-period">.</span></h2>
+        <p class="detail-lead" data-i18n="sync_lead">A realistic business-systems case simulation: how should an e-commerce platform keep order and inventory data consistent across connected services?</p>
+        <div class="detail-visual sync-visual" aria-label="Conceptual diagram of storefront, order service, and inventory service"><div class="system-node"><span>01</span><b>Storefront</b><small>Customer order</small></div><div class="system-connector">⇄</div><div class="system-node system-node-active"><span>02</span><b>Order API</b><small>Validation + events</small></div><div class="system-connector">⇄</div><div class="system-node"><span>03</span><b>Inventory</b><small>Stock update</small></div></div>
+        <div class="detail-columns"><div><h3 data-i18n="problem_heading">The problem space</h3><p data-i18n="sync_problem">Separate services can fall out of sync. A customer may place an order while stock data is stale, duplicated, or updated late. The project explores the business rules and data flow needed to reduce those gaps.</p></div><div><h3 data-i18n="approach_heading">My approach</h3><p data-i18n="sync_approach">Map the workflow and edge cases first, define the data model and API contract, then implement and test a small working flow with SQL and Python.</p></div></div>
+        <div class="detail-bottom"><div class="tag-row"><span>SQL</span><span>Python</span><span>REST API</span><span>GitHub</span><span>Jira</span></div><span class="mono muted" data-i18n="scope_label">CASE SIMULATION · NOT CLIENT WORK</span><button class="back-to-projects" type="button" data-open="projects-window">← <span data-i18n="back_to_projects">All projects</span></button></div>
+      </div><div class="window-resize-handle" aria-hidden="true"></div>
+    </section>
+
+    <!-- PROJECT DETAIL: PETCARE -->
+    <section class="window detail-window window-pet" id="pet-window" data-window="pet-window" data-era="modern" aria-label="PetCare iOS project" tabindex="-1" hidden>
+      <div class="window-titlebar drag-handle"><div class="window-appmark appmark-pet">⌂</div><span class="window-title">PetCare iOS — Project File</span><div class="window-controls"><button class="window-control minimize" type="button" data-minimize aria-label="Minimize window"><span></span></button><button class="window-control maximize" type="button" data-maximize aria-label="Maximize window"><span></span></button><button class="window-control close" type="button" data-close aria-label="Close window"><span></span></button></div></div>
+      <div class="window-content detail-content">
+        <div class="detail-meta"><span class="project-status status-build" data-i18n="status_building">BUILDING</span><span class="mono muted">2026 · NATIVE IOS</span></div>
+        <h2>PetCare<br>iOS<span class="accent-period">.</span></h2>
+        <p class="detail-lead" data-i18n="pet_lead">A pet-care app concept built around one shared space for each pet, with everyone contributing to the same timeline.</p>
+        <div class="pet-mockup"><div class="phone-frame"><div class="phone-top"><span>9:41</span><span>● ● ●</span></div><div class="pet-app-header"><span>My pets</span><b>＋</b></div><div class="pet-profile"><div class="pet-avatar">🐾</div><div><b>Bailey</b><small>Shared family space</small></div></div><div class="pet-timeline-label">SHARED TIMELINE</div><div class="pet-event"><i class="event-dot"></i><div><b>Daily walk</b><small>Today · Min added an update</small></div></div><div class="pet-event"><i class="event-dot event-dot--blue"></i><div><b>Meal &amp; medication</b><small>Yesterday · Family update</small></div></div><div class="pet-add">＋ Add to timeline</div></div><div class="mockup-caption" data-i18n="pet_mock_caption">CONCEPTUAL UI PREVIEW</div></div>
+        <div class="detail-columns"><div><h3 data-i18n="pet_focus_heading">Product focus</h3><p data-i18n="pet_focus">The core product decision is a shared pet space rather than separate personal logs. It is designed around continuity: everyone involved can see and contribute to the same record.</p></div><div><h3 data-i18n="pet_build_heading">What I’m building</h3><p data-i18n="pet_build">A native SwiftUI project. The work includes shaping the app structure, implementing screens, and learning the iOS development workflow through iteration.</p></div></div>
+        <div class="detail-bottom"><div class="tag-row"><span>SwiftUI</span><span>iOS</span><span>GitHub</span></div><a class="inline-link" href="https://github.com/Min-vscode/PetCare-iOS" target="_blank" rel="noreferrer">View repository ↗</a><button class="back-to-projects" type="button" data-open="projects-window">← <span data-i18n="back_to_projects">All projects</span></button></div>
+      </div><div class="window-resize-handle" aria-hidden="true"></div>
+    </section>
+
+    <!-- PROJECT DETAIL: EMOOT -->
+    <section class="window detail-window window-emoot" id="emoot-window" data-window="emoot-window" data-era="win10" aria-label="Emoot startup experience" tabindex="-1" hidden>
+      <div class="window-titlebar drag-handle"><div class="window-appmark appmark-emoot">✳</div><span class="window-title">Emoot — Experience Notes</span><div class="window-controls"><button class="window-control minimize" type="button" data-minimize aria-label="Minimize window"><span></span></button><button class="window-control maximize" type="button" data-maximize aria-label="Maximize window"><span></span></button><button class="window-control close" type="button" data-close aria-label="Close window"><span></span></button></div></div>
+      <div class="window-content detail-content">
+        <div class="detail-meta"><span class="project-status status-experience" data-i18n="status_experience">EXPERIENCE</span><span class="mono muted">2025 · STARTUP</span></div>
+        <h2>Emoot<span class="accent-period">.</span><br><span class="detail-subtitle" data-i18n="emoot_subtitle">Social impact program development</span></h2>
+        <p class="detail-lead" data-i18n="emoot_lead">A program focused on emotional intelligence and financial confidence for young Canadians, including a Savings Goal experience.</p>
+        <div class="emoot-work-grid"><div class="emoot-work-card"><span>01</span><b data-i18n="emoot_card_1">Experience design</b><p data-i18n="emoot_card_1_desc">Contributed to Figma prototype work around the user-facing experience.</p></div><div class="emoot-work-card"><span>02</span><b data-i18n="emoot_card_2">User insight</b><p data-i18n="emoot_card_2_desc">Prepared user-testing interview plans to help explore needs and feedback.</p></div><div class="emoot-work-card"><span>03</span><b data-i18n="emoot_card_3">Program coordination</b><p data-i18n="emoot_card_3_desc">Supported documentation, timelines, and progress-recognition ideas.</p></div></div>
+        <div class="detail-columns"><div><h3 data-i18n="emoot_learning_heading">What I learned</h3><p data-i18n="emoot_learning">Product work is not only about the interface. It also depends on understanding people, coordinating moving parts, and making progress visible to a team.</p></div><div><h3 data-i18n="emoot_relevance_heading">Why it matters</h3><p data-i18n="emoot_relevance">This experience shaped how I approach business and technology problems: start with the person and the process, then choose the tool.</p></div></div>
+        <div class="detail-bottom"><div class="tag-row"><span>Figma</span><span>User Research</span><span>Documentation</span><span>Coordination</span></div><span class="mono muted" data-i18n="experience_note">SELECTED EXPERIENCE</span><button class="back-to-projects" type="button" data-open="projects-window">← <span data-i18n="back_to_projects">All projects</span></button></div>
+      </div><div class="window-resize-handle" aria-hidden="true"></div>
+    </section>
+
+    <!-- PROJECT DETAIL: SCRATCH / WINDOWS 7 ERA -->
+    <section class="window detail-window window-scratch" id="scratch-window" data-window="scratch-window" data-era="win7" aria-label="Early Scratch programming experience" tabindex="-1" hidden>
+      <div class="window-titlebar drag-handle"><div class="window-appmark appmark-scratch"><span class="scratch-cat">●</span></div><span class="window-title">Scratch — First Experiments</span><div class="window-controls"><button class="window-control minimize" type="button" data-minimize aria-label="Minimize window"><span></span></button><button class="window-control maximize" type="button" data-maximize aria-label="Maximize window"><span></span></button><button class="window-control close" type="button" data-close aria-label="Close window"><span></span></button></div></div>
+      <div class="window-content detail-content scratch-content">
+        <div class="detail-meta"><span class="project-status status-origin" data-i18n="status_origin">THE BEGINNING</span><span class="mono muted">2011–12 · ELEMENTARY SCHOOL</span></div>
+        <h2 data-i18n="scratch_heading">Before I knew what code could do<span class="accent-period">.</span></h2>
+        <p class="detail-lead" data-i18n="scratch_lead">My first experience with programming was through Scratch. It made logic feel tangible: snap blocks together, give instructions, and see something happen on screen.</p>
+        <div class="scratch-scene"><div class="scratch-stage"><div class="scratch-sun"></div><div class="scratch-hill hill-one"></div><div class="scratch-hill hill-two"></div><div class="scratch-cat-figure"><span class="cat-ear"></span><span class="cat-eye eye-one"></span><span class="cat-eye eye-two"></span><span class="cat-tail"></span></div><div class="scratch-speech">when green flag clicked</div></div><div class="scratch-blocks"><span class="block-event">when <b>⚑</b> clicked</span><span class="block-motion">move <b>10</b> steps</span><span class="block-control">repeat <b>10</b></span><span class="block-motion">turn <b>15°</b></span></div></div>
+        <div class="detail-columns"><div><h3 data-i18n="scratch_memory_heading">A small beginning</h3><p data-i18n="scratch_memory">I remember the appeal of making a character respond to instructions. It was an early lesson that software is built from small, understandable steps.</p></div><div><h3 data-i18n="scratch_thread_heading">The thread that continued</h3><p data-i18n="scratch_thread">The tools have changed, but the curiosity is similar: understand the rules, connect the pieces, test what happens, and keep iterating.</p></div></div>
+        <div class="detail-bottom"><div class="tag-row"><span>Scratch</span><span>Logic</span><span>Creative Computing</span></div><span class="mono muted" data-i18n="memory_note">A PERSONAL MILESTONE, NOT A FORMAL PROJECT</span><button class="back-to-projects" type="button" data-open="projects-window">← <span data-i18n="back_to_projects">All projects</span></button></div>
+      </div><div class="window-resize-handle" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <div class="start-menu" id="startMenu" hidden>
+    <div class="start-menu-head"><div class="start-avatar">M</div><div><b>Min</b><small data-i18n="start_subtitle">Personal workspace</small></div><span class="start-menu-status">●</span></div>
+    <div class="start-menu-label" data-i18n="start_apps">PINNED</div>
+    <div class="start-menu-grid">
+      <button type="button" data-open="about-window"><span>◉</span><small data-i18n="icon_about">About Me</small></button>
+      <button type="button" data-open="projects-window"><span>▰</span><small data-i18n="icon_projects">Projects</small></button>
+      <button type="button" data-open="timeline-window"><span>◷</span><small data-i18n="icon_timeline">Timeline</small></button>
+      <button type="button" data-open="toolbox-window"><span>▦</span><small data-i18n="icon_toolbox">Toolbox</small></button>
+      <button type="button" data-open="contact-window"><span>✉</span><small data-i18n="icon_contact">Contact</small></button>
+    </div>
+    <div class="start-menu-foot"><span>MIN.OS <small>v1.0</small></span><span>VANCOUVER, BC</span></div>
+  </div>
+
+  <footer class="taskbar" aria-label="System taskbar">
+    <button class="start-button" id="startButton" type="button" aria-label="Open start menu" aria-expanded="false"><span class="start-glyph"><i></i><i></i><i></i><i></i></span></button>
+    <div class="taskbar-apps" id="taskbarApps" aria-label="Open windows">
+      <button class="taskbar-app is-active" type="button" data-task="about-window" aria-label="About Min"><span>◉</span><i></i></button>
+    </div>
+    <div class="taskbar-spacer"></div>
+    <div class="taskbar-tray"><span class="tray-era" id="trayEra">MODERN DESKTOP</span><span class="tray-divider"></span><span class="tray-clock" id="clockTime">--:--</span><span class="tray-date" id="clockDate">---</span></div>
+  </footer>
+  <div class="mobile-launcher" aria-label="Portfolio navigation">
+    <button type="button" data-open="about-window"><span>◉</span><small data-i18n="icon_about">About</small></button>
+    <button type="button" data-open="projects-window"><span>▰</span><small data-i18n="icon_projects">Work</small></button>
+    <button type="button" data-open="timeline-window"><span>◷</span><small data-i18n="icon_timeline">Timeline</small></button>
+    <button type="button" data-open="toolbox-window"><span>▦</span><small data-i18n="icon_toolbox">Tools</small></button>
+    <button type="button" data-open="contact-window"><span>✉</span><small data-i18n="icon_contact">Contact</small></button>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
